@@ -1,0 +1,83 @@
+
+body {
+  background-color: #f8f9fa;
+  color: #292b2c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navbar-brand {
+  color: #5c432f;
+  font-family:Ink Free;
+  transition: 0.7s ease; 
+}
+.navbar-brand:hover{
+  transform: translateY(-0.75px);
+}
+nav .nav-link{ 
+  font-weight: 900;
+  font-family: Comic Sans MS;
+  transition: 0.7s ease; 
+}
+nav .nav-link.active{
+  border-bottom: 5px solid #198754;
+}
+nav .nav-link:hover{
+  transform: translateY(-2px);
+}
+.cursor-pointer{
+  cursor: pointer;
+}
+.cursor-default{
+  cursor: default;
+}
+.imagen-carrusel {
+  height: 430px;
+  object-fit: cover;
+  filter: brightness(0.40);
+}
+.carousel-caption { 
+  bottom: 18%; 
+}
+.texto-intro { 
+  max-width: 720px; 
+}
+.producto-img { 
+  height: 230px; 
+  object-fit: cover; 
+}
+.card { 
+  border: 0;
+  transition: 0.5s ease; 
+}
+.card:hover{
+  transform: translateY(-10px);
+}
+.card-body { 
+  padding: 1.25rem; 
+}
+.pilar, .seccion-contacto {
+  background-color: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.icono-pilar { 
+  font-size: 2rem; 
+}
+.equipo-img { 
+  width: 145px; height: 145px; object-fit: cover; border-radius: 50%; 
+}
+.overflow-x-auto::-webkit-scrollbar{
+  display: none;
+}
+.overflow-x-auto {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.footer { 
+  background-color: #212529; color: #f8f9fa; 
+}
+@media (max-width: 767.98px) {
+  .imagen-carrusel { height: 300px; }
+  .carousel-caption { bottom: 8%; }
+  .carousel-caption h1, .carousel-caption h2 { font-size: 1.8rem; }
+  .carousel-caption p { font-size: 1rem; }
+}
